@@ -28,7 +28,7 @@ A little train drives itself along the track. The two builders run ahead of it a
 - Stand on a switch and press the action button to flip it.
 - `Esc` or Start pauses, `M` turns the music on or off, double-click for full screen.
 
-## What is in the 36 levels
+## What is in the 42 levels
 
 Rails and bridges, rocks and logs, cows, switches, stations, night levels, drawbridges, snow, coal for the engine, falling rocks, fire and water buckets, ice, rideable unicorns that fly over water, and passengers: a bunny, a chick and a cat wait at stations and want to get to their own house, so the switches decide who gets home. Every animal left behind costs a star.
 
