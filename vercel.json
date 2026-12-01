@@ -1,0 +1,3 @@
+{
+  "redirects": [{ "source": "/", "destination": "/two-builders.html", "permanent": false }]
+}
